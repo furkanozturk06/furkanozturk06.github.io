@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbit: Z / Yörünge: Z - Support / Destek</title>
+<style>
+  :root { --bg: #f4f8fb; --text: #14202b; --muted: #55677a; --accent: #0b6e94; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #070c16; --text: #e6eff7; --muted: #9bb0c3; --accent: #ffb13d; }
+  }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; line-height: 1.6; color: var(--text); background: var(--bg); }
+  h1 { font-size: 1.6em; color: var(--accent); } h2 { font-size: 1.2em; margin-top: 1.6em; color: var(--accent); }
+  a { color: var(--accent); }
+  .langs { font-size: 0.95em; margin: 0 0 8px; }
+  .meta { color: var(--muted); font-size: 0.9em; }
+  hr { margin: 40px 0; border: 0; border-top: 1px solid var(--muted); opacity: 0.4; }
+</style>
+</head>
+<body>
+
+<p class="langs"><a href="#en">English</a> · <a href="#tr">Türkçe</a></p>
+
+<section id="en" lang="en">
+<h1>Orbit: Z - Support</h1>
+<p>For questions, bug reports and suggestions: <a href="mailto:furknozturk06@gmail.com">furknozturk06@gmail.com</a></p>
+<p>Please include your device model and a short description of the problem.</p>
+
+<h2>FAQ</h2>
+<p><b>Do I need an account or the internet?</b><br>No. The game needs no account and can be played offline.</p>
+<p><b>Where is my progress stored?</b><br>Only on your device. Deleting the game deletes your progress, unless your phone's automatic backup restores it.</p>
+<p><b>How do I earn stars?</b><br>Up to three per level: by score in classic levels, by solving puzzles without a hint, and by time in boss fights. The daily puzzle and your endless mode record also give stars.</p>
+<p><b>What are stars for?</b><br>You spend them in the Hangar to unlock and upgrade ships and weapons. Each ship plays differently.</p>
+<p><b>How do I swap the ball I am holding?</b><br>Tap your ship: the ball in hand and the next one change places.</p>
+<p><b>Are there ads or purchases?</b><br>No.</p>
+<p>Privacy policy: <a href="gizlilik.html#en">Privacy Policy</a></p>
+</section>
+
+<hr>
+
+<section id="tr" lang="tr">
+<h1>Yörünge: Z - Destek</h1>
+<p>Soru, hata bildirimi ve önerileriniz için: <a href="mailto:furknozturk06@gmail.com">furknozturk06@gmail.com</a></p>
+<p>Lütfen cihaz modelinizi ve sorunu kısaca yazın.</p>
+
+<h2>Sık sorulan sorular</h2>
+<p><b>Hesap ya da internet gerekiyor mu?</b><br>Hayır. Oyun hesap istemez ve internetsiz oynanabilir.</p>
+<p><b>İlerlemem nerede saklanıyor?</b><br>Yalnızca cihazınızda. Oyunu silerseniz, telefonunuzun otomatik yedeği geri getirmedikçe ilerleme de silinir.</p>
+<p><b>Yıldız nasıl kazanılır?</b><br>Her bölümde en çok üç yıldız var: klasik bölümlerde puana, bulmacalarda ipucusuz çözmeye, patronlarda süreye göre. Günlük bulmaca ve sonsuz mod rekoru da yıldız verir.</p>
+<p><b>Yıldızlar ne işe yarar?</b><br>Hangar'da gemi ve silah açıp geliştirmek için harcanır. Her geminin oynanışı farklıdır.</p>
+<p><b>Elimdeki topu nasıl değiştiririm?</b><br>Geminize dokunun: elinizdeki topla sıradaki top yer değiştirir.</p>
+<p><b>Reklam ya da satın alma var mı?</b><br>Hayır.</p>
+<p>Gizlilik politikası: <a href="gizlilik.html#tr">Gizlilik Politikası</a> ve <a href="gizlilik.html#kvkk">KVKK Aydınlatma Metni</a></p>
+</section>
+
+<script>
+  // Türkçe kullanıcıyı doğrudan Türkçe bölüme götürür: adreste bölüm yoksa ve tarayıcının dili Türkçeyse #tr'ye atlar.
+  if (!location.hash && /^tr(-|$)/i.test(navigator.language || '')) location.replace('#tr');
+</script>
+</body>
+</html>
